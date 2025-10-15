@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinagres Raíces - Sabor Artesanal</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+        }
+        h1, h2, h3 {
+            font-family: 'Lora', serif;
+        }
+        /* Estilos para los radio buttons personalizados */
+        .peer:checked ~ label {
+            border-color: #047857; /* emerald-700 */
+            box-shadow: 0 0 0 2px #10b981; /* emerald-500 */
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <!-- Header -->
+    <header class="bg-white py-6 border-b border-stone-200 shadow-sm">
+        <div class="container mx-auto px-6 flex items-center justify-center gap-4 md:gap-6">
+            <!-- Logo -->
+            <img src="gallery/logo vinagres.jpeg" alt="Logo Vinagres Raíces" class="h-16 w-16 md:h-40 md:w-40 rounded-full">
+            <!-- Título y Subtítulo -->
+            <div class="text-left">
+                <h1 class="text-4xl md:text-5xl font-bold text-emerald-900">Vinagres Raíces</h1>
+                <p class="text-lg md:text-xl text-stone-600 mt-1">El secreto artesanal para tu bienestar.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenedor Principal del Producto -->
+    <main class="py-12">
+        <div class="container mx-auto px-6">
+            <!-- Sección del Producto -->
+            <div class="bg-white p-8 rounded-2xl shadow-xl max-w-4xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 md:place-items-center">
+                
+                    <!-- Columna de la Imagen -->
+                    <div>
+                        <img src="gallery/11d83590-14b6-469e-b1df-c5d0dbcc58df.png" alt="Botella de Vinagre Raíces" class="w-auto h-auto object-cover rounded-lg shadow-md">
+                    </div>
+    
+                    <!-- Columna de Detalles y Compra -->
+                    <div class="flex flex-col h-full w-full">
+                        <h2 class="text-4xl font-semibold text-emerald-800">Vinagre de Manzana Artesanal</h2>
+                        <p class="text-stone-600 mt-4 text-lg leading-relaxed">
+                            Descubri el poder de un vinagre <strong>100% artesanal</strong>, concebido como un suplemento para potenciar tu salud. Nuestro elixir, fruto de una fermentación natural y sin presencia de aditivos, azucares ni conservantes, es tu aliado para:
+                            <br><br>
+                            ✓ Ayudar a regular los niveles de azúcar.<br>
+                            ✓ Facilitar la digestión y la pérdida de peso.<br>
+                            ✓ Fortalecer tu sistema inmunológico.<br>
+                            ✓ Cuidar tu piel y cabello con aplicaciones tópicas.
+                        </p>
+                        
+                        <div class="mt-8">
+                            <span id="product-price" class="text-5xl font-bold text-emerald-900">$1.500</span>
+                            <span class="text-stone-500 ml-2">/ por unidad</span>
+                        </div>
+    
+                        <!-- Selector de Tamaño y Cantidad -->
+                        <div class="mt-auto pt-8 space-y-6">
+                            <div>
+                                <label class="block text-lg font-semibold text-stone-700 mb-3">1. Elige el tamaño:</label>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <input type="radio" id="size-250" name="size" value="250" class="hidden peer" checked>
+                                        <label for="size-250" class="block cursor-pointer py-3 px-5 border border-stone-300 rounded-lg text-center transition-all">250ml</label>
+                                    </div>
+                                    <div>
+                                        <input type="radio" id="size-500" name="size" value="500" class="hidden peer">
+                                        <label for="size-500" class="block cursor-pointer py-3 px-5 border border-stone-300 rounded-lg text-center transition-all">500ml</label>
+                                    </div>
+                                </div>
+                            </div>
+    
+                            <div>
+                                <label for="quantity-selector" class="block text-lg font-semibold text-stone-700 mb-3">2. Selecciona la Cantidad:</label>
+                                <select id="quantity-selector" class="w-full p-3 border border-stone-300 rounded-lg text-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                                    <option value="1">1 Unidad</option>
+                                    <option value="2">2 Unidades</option>
+                                    <option value="3">3 Unidades</option>
+                                    <option value="4">4 Unidades</option>
+                                    <option value="5">5 Unidades</option>
+                                </select>
+                            </div>
+                            
+                            <!-- Cartel de Monto Total -->
+                            <div class="text-center my-4 p-4 bg-emerald-50 rounded-lg border border-emerald-200">
+                                <span class="text-lg font-semibold text-emerald-800">MONTO TOTAL:</span>
+                                <span id="total-amount" class="text-3xl font-bold text-emerald-900 ml-2">$1.500</span>
+                            </div>
+        
+                            <button id="btn-comprar" class="w-full bg-emerald-700 text-white py-4 rounded-lg text-xl font-bold hover:bg-emerald-800 transition-transform transform hover:scale-105 flex items-center justify-center gap-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.886-.001 2.267.655 4.398 1.908 6.161l.217.324-1.283 4.686 4.793-1.242.327.202z"/></svg>
+                                Pedir por WhatsApp
+                            </button>
+                        </div>
+                    </div>
+    
+                </div>
+            </div>
+    
+            <!-- Pie de Página -->
+            <footer class="text-center mt-12 text-stone-500">
+                <p>&copy; 2025 Vinagres Raíces. Todos los derechos reservados.</p>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Lógica de JavaScript -->
+    <script>
+        // --- CONFIGURACIÓN ---
+        const telefonoTio = "5491152591305"; 
+        
+        const product = {
+            name: "Vinagre de Manzana Artesanal",
+            sizes: {
+                250: { price: 4500, label: "250ml" },
+                500: { price: 8000, label: "500ml" }
+            }
+        };
+        
+        // --- ELEMENTOS DEL DOM ---
+        const priceElement = document.getElementById('product-price');
+        const quantitySelector = document.getElementById('quantity-selector');
+        const purchaseButton = document.getElementById('btn-comprar');
+        const sizeRadios = document.querySelectorAll('input[name="size"]');
+        const totalAmountElement = document.getElementById('total-amount');
+
+        // --- FUNCIONES ---
+        function updateOrderDetails() {
+            const selectedSize = document.querySelector('input[name="size"]:checked').value;
+            const quantity = parseInt(quantitySelector.value);
+            
+            const unitPrice = product.sizes[selectedSize].price;
+            const totalPrice = unitPrice * quantity;
+            
+            // Actualizar precio por unidad
+            priceElement.textContent = unitPrice.toLocaleString('es-AR', { style: 'currency', currency: 'ARS' });
+            
+            // Actualizar monto total
+            totalAmountElement.textContent = totalPrice.toLocaleString('es-AR', { style: 'currency', currency: 'ARS' });
+        }
+
+        function handlePurchase() {
+            const selectedSizeValue = document.querySelector('input[name="size"]:checked').value;
+            const selectedSizeInfo = product.sizes[selectedSizeValue];
+            const quantity = parseInt(quantitySelector.value);
+            
+            const total = (selectedSizeInfo.price * quantity).toLocaleString('es-AR', { style: 'currency', currency: 'ARS' });
+
+            // Crear el mensaje para WhatsApp con un formato de lista más claro
+            let mensaje = `¡Hola Vinagres Raíces! \n\nQuisiera hacer el siguiente pedido:\n\n`;
+            mensaje += `*DETALLE DEL PEDIDO:*\n`;
+            mensaje += `- Producto: *${product.name}*\n`;
+            mensaje += `- Tamaño: *${selectedSizeInfo.label}*\n`;
+            mensaje += `- Cantidad: *${quantity} ${quantity > 1 ? 'unidades' : 'unidad'}*\n`;
+            mensaje += `--------------------\n`;
+            mensaje += `*TOTAL A PAGAR: ${total}*\n\n`;
+            mensaje += `¡Gracias! Quedo a la espera para coordinar el pago y el envío.`;
+
+            // Codificar y abrir URL de WhatsApp
+            const encodedMessage = encodeURIComponent(mensaje);
+            const whatsappUrl = `https://wa.me/${telefonoTio}?text=${encodedMessage}`;
+
+            window.open(whatsappUrl, '_blank');
+        }
+
+        // --- EVENT LISTENERS ---
+        sizeRadios.forEach(radio => radio.addEventListener('change', updateOrderDetails));
+        quantitySelector.addEventListener('change', updateOrderDetails);
+        purchaseButton.addEventListener('click', handlePurchase);
+
+        // --- INICIALIZACIÓN ---
+        // Actualizar los precios al cargar la página por primera vez
+        updateOrderDetails();
+    </script>
+</body>
+</html>
+
